@@ -1,38 +1,10 @@
-# 박종민 · Jongmin Park
+# Hi, I'm Jongmin
 
-**신뢰를 지키며, 고객에게 필요한 변화를 끝까지 만듭니다.**
+I build small tools for everyday work and experiment with AI, data, and automation.
 
-사업·운영·제품·데이터를 연결하는 제너럴리스트입니다. 북아이피스에서 Ops & Data Team Leader로 일하며, 파트너와 고객의 요구를 정책·시스템·운영 도구로 구체화합니다.
+A couple of things here:
 
-문제를 정의하고 이해관계자를 설득하는 데서 출발해, 직접 프로토타입을 만들고 출시 후 운영까지 연결하는 일을 좋아합니다. 이곳에는 그 과정에서 만든 공개 가능한 도구를 모았습니다.
+- [Obsidian Note Saver](https://github.com/jongminpark51/obsidian-note-saver) — a Windows app that turns quick notes into organized Markdown using Gemini or Codex CLI.
+- [PDF Binding Tool](https://github.com/jongminpark51/pod_pdf_binding_tool) — a Streamlit app for merging PDFs and adding watermarks to print samples.
 
-[LinkedIn](https://www.linkedin.com/in/jongminpark51/)
-
-## 공개 프로젝트
-
-### [Obsidian Note Saver](https://github.com/jongminpark51/obsidian-note-saver)
-**메모를 남기는 순간과 정리하는 과정을 연결하는 Windows 앱**
-
-- **문제:** 빠르게 기록한 메모를 다시 분류하고 문서 속성을 입력하는 반복 작업.
-- **구현:** Gemini CLI 또는 Codex CLI로 메모를 분류·정리하고, Markdown과 YAML 속성으로 Obsidian에 저장합니다.
-- **설계:** 원문 유지·내용 다듬기·AI 없이 Inbox 저장을 선택할 수 있습니다. 저장 경로 검증과 파일명 중복 처리를 포함합니다.
-- **기술:** PowerShell · WPF · C# · Gemini CLI · Codex CLI
-
-### [PDF 제본 샘플 생성 도구](https://github.com/jongminpark51/pod_pdf_binding_tool)
-**반복되는 PDF 샘플 제작을 하나의 작업 흐름으로 묶은 도구**
-
-- **문제:** 여러 PDF의 순서를 조정하고 병합·워터마크 적용을 반복해야 하는 운영 업무.
-- **구현:** 파일 업로드 → 순서 조정 → 워터마크 적용 → PDF 생성·다운로드 흐름을 제공합니다.
-- **운영:** Windows 실행 스크립트, 운영자 가이드, Windows·Linux smoke test 구성을 포함합니다.
-- **기술:** Python · Streamlit
-
-## 일하는 방식
-
-- **신뢰를 기준으로 판단합니다.** 파트너가 이해할 수 있는 조건과 일관된 운영 기준을 중요하게 생각합니다.
-- **고객이 사용하는 품질까지 봅니다.** 데이터 적재·검수·공급과 실제 이용 경험을 연결합니다.
-- **작게 만들어 확인합니다.** Codex·Gemini를 기획·구현·검증에 활용하고, 현장의 피드백을 기능과 운영 방식에 반영합니다.
-- **여러 조직의 실행을 연결합니다.** CX·파트너 운영·정산·데이터·B2B의 요구를 함께 살피며 개발·공급 일정을 조율합니다.
-
-## 관심 분야
-
-Product Operations · 데이터 제품과 품질 · 파트너 정산 · B2B 사업 · AI를 활용한 업무 도구
+Mostly Python, TypeScript, and PowerShell. Often built with a little help from AI.
